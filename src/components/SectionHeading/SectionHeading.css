@@ -1,0 +1,8 @@
+.section-heading { max-width: 680px; }
+.section-heading--center { margin-inline: auto; text-align: center; }
+.section-heading h2 { color: var(--white); font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3.55rem); font-weight: 600; letter-spacing: -0.055em; line-height: 1.02; margin: 0.9rem 0 1rem; }
+.section-heading__text { color: var(--text-muted); font-size: 1rem; line-height: 1.7; margin: 0; max-width: 580px; }
+.section-heading--center .section-heading__text { margin-inline: auto; }
+.section-heading--light h2, .section-heading--light .section-heading__text { color: var(--ink); }
+.eyebrow { align-items: center; color: var(--blue-pale); display: inline-flex; font-size: 0.7rem; font-weight: 700; gap: 0.6rem; letter-spacing: 0.17em; margin: 0; text-transform: uppercase; }
+.eyebrow::before { background: var(--blue-pale); content: ''; display: inline-block; height: 1px; width: 28px; }

@@ -1,0 +1,6 @@
+.animated-background { inset: 0; overflow: hidden; pointer-events: none; position: absolute; z-index: 0; }
+.animated-background__grid { background-image: linear-gradient(rgba(101, 199, 255, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(101, 199, 255, 0.06) 1px, transparent 1px); background-size: 64px 64px; inset: 0; mask-image: linear-gradient(to bottom, black 5%, transparent 88%); opacity: 0.45; position: absolute; transform: perspective(520px) rotateX(62deg) scale(1.8) translateY(18%); transform-origin: center bottom; }
+.animated-background__orb { border-radius: 50%; filter: blur(2px); position: absolute; }
+.animated-background__orb--one { animation: orb-drift 12s ease-in-out infinite alternate; background: rgba(23, 107, 255, 0.22); height: 34rem; right: -8rem; top: -11rem; width: 34rem; }
+.animated-background__orb--two { animation: orb-drift 15s 1s ease-in-out infinite alternate-reverse; background: rgba(0, 163, 255, 0.12); bottom: -20rem; height: 32rem; left: 30%; width: 32rem; }
+@keyframes orb-drift { from { transform: translate3d(-12px, -8px, 0) scale(.98); } to { transform: translate3d(14px, 12px, 0) scale(1.04); } }

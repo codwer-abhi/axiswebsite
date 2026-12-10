@@ -1,0 +1,2 @@
+#root { min-height: 100vh; }
+::selection { background: rgba(101, 199, 255, .26); color: white; }

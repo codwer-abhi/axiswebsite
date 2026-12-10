@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root { --ink: #050914; --ink-soft: #080f20; --surface: #0b1428; --surface-light: #101d35; --blue: #176bff; --blue-bright: #3285ff; --blue-pale: #65c7ff; --white: #f6f9ff; --text-muted: #9baac2; --text-dim: #63748e; --line: rgba(80, 140, 255, .18); --line-strong: rgba(126, 176, 255, .35); --font-body: 'Manrope', sans-serif; --font-display: 'Manrope', sans-serif; --font-mono: 'DM Mono', monospace; }
+* { box-sizing: border-box; }
+html { background: var(--ink); scroll-behavior: smooth; }
+body { background: var(--ink); color: var(--white); font-family: var(--font-body); margin: 0; min-width: 320px; overflow-x: hidden; }
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+button { cursor: pointer; }
+img { display: block; max-width: 100%; }
+.container { margin: 0 auto; max-width: 1180px; padding-left: 2rem; padding-right: 2rem; width: 100%; }
+.page-section { padding: 7.5rem 0; position: relative; }
+.page-section--muted { background: var(--ink-soft); }
+.page-section--light { background: #edf3f8; color: var(--ink); }
+.text-blue { color: var(--blue-pale); }
+.mono { font-family: var(--font-mono); }
+@media (max-width: 760px) { .container { padding-left: 1.15rem; padding-right: 1.15rem; } .page-section { padding: 5.3rem 0; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; } }

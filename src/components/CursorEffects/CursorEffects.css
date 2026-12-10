@@ -1,0 +1,8 @@
+.cursor-effects { inset: 0; pointer-events: none; position: fixed; z-index: 50; }
+.cursor-effects__orb, .cursor-effects__ring { left: var(--cursor-x, -100px); position: absolute; top: var(--cursor-y, -100px); transform: translate(-50%, -50%); }
+.cursor-effects__orb { background: radial-gradient(circle, rgba(101, 199, 255, .28), rgba(23, 107, 255, .08) 42%, transparent 72%); border-radius: 50%; filter: blur(3px); height: 78px; transition: left 120ms ease-out, top 120ms ease-out; width: 78px; }
+.cursor-effects__ring { border: 1px solid rgba(101, 199, 255, .7); border-radius: 50%; height: 24px; transition: height 180ms ease, left 80ms ease-out, top 80ms ease-out, width 180ms ease; width: 24px; }
+.cursor-effects__ripple { animation: cursor-ripple 750ms cubic-bezier(.15, .7, .25, 1) both; border: 1px solid rgba(101, 199, 255, .9); border-radius: 50%; height: 18px; left: var(--ripple-x, -100px); opacity: 0; position: absolute; top: var(--ripple-y, -100px); transform: translate(-50%, -50%); width: 18px; }
+@keyframes cursor-ripple { 0% { box-shadow: 0 0 0 0 rgba(101, 199, 255, .36); opacity: .95; } 100% { box-shadow: 0 0 0 18px rgba(101, 199, 255, 0); height: 96px; opacity: 0; width: 96px; } }
+@media (hover: none), (pointer: coarse) { .cursor-effects { display: none; } }
+@media (prefers-reduced-motion: reduce) { .cursor-effects { display: none; } }

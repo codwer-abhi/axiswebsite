@@ -3,3 +3,40 @@
 .contact-bottom { padding: 2rem 0; } .contact-bottom__inner { align-items: center; display: flex; justify-content: space-between; } .contact-bottom__inner > span { color: var(--text-muted); font-size: .75rem; } .contact-bottom__inner > a { color: var(--blue-pale); font-family: var(--font-mono); font-size: .8rem; } .contact-bottom__inner > a span { margin-left: .3rem; }
 @media (max-width: 850px) { .contact-grid { gap: 3rem; grid-template-columns: 1fr; } .contact-aside > p:not(.eyebrow) { max-width: 550px; } }
 @media (max-width: 600px) { .contact-form-wrap { padding: 1.2rem; } .contact-form-wrap__head { flex-direction: column; gap: .8rem; } .contact-form-wrap__head > span { text-align: left; } .form-row { grid-template-columns: 1fr; gap: 0; } .contact-bottom__inner { align-items: flex-start; flex-direction: column; gap: .7rem; } }
+
+/* Project Budget Range Slider */
+
+.budget-field {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+
+.budget-value {
+  color: var(--blue-pale);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+  order: 1;
+}
+
+.budget-slider {
+  width: 100%;
+  max-width: 100%;
+  cursor: pointer;
+  accent-color: var(--blue-pale);
+  margin: 0 auto;
+  order: 2;
+}
+
+.budget-range-labels {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  color: var(--text-muted);
+  font-size: .75rem;
+  order: 3;
+}

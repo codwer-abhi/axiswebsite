@@ -2,7 +2,7 @@ import { Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { NavLink, Link } from 'react-router-dom'
 import { navigationLinks } from '../../data/navigationData'
-import logo from '../../assets/images/ChatGPT_Image_Oct_27,_2025,_04_03_07_PM.png'
+import logo from '../../assets/images/axislogo.png'
 import './Navbar.css'
 
 function Navbar() {

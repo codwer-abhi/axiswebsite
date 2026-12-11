@@ -2,7 +2,7 @@
 .navbar--scrolled { backdrop-filter: blur(16px); background: rgba(5, 9, 20, 0.84); box-shadow: 0 1px 0 var(--line); padding: .75rem 0; position: fixed; }
 .navbar__inner { align-items: center; display: flex; justify-content: space-between; }
 .brand { display: inline-flex; }
-.brand__image { background: white; border-radius: .35rem; display: flex; height: 34px; overflow: hidden; padding: 2px 7px; width: 142px; }
+.brand__image {  border-radius: .35rem; display: flex; height: 70px; overflow: hidden;  width: 160px; }
 .brand__image img { height: 100%; object-fit: contain; width: 100%; }
 .navbar__links { align-items: center; display: flex; gap: 1.75rem; }
 .navbar__link { color: rgba(255,255,255,.68); font-size: .78rem; font-weight: 700; letter-spacing: .03em; position: relative; transition: color 160ms ease; }

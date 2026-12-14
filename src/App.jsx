@@ -15,7 +15,7 @@ import Blog from './pages/Blog/Blog'
 import NotFound from './pages/NotFound/NotFound'
 import CertificateVerification from './components/CertificateVerification/CertificateVerification'
 import './App.css'
-
+import Chatbot from "./components/Chatbot/Chatbot";
 function RouteReset() {
   const { pathname } = useLocation()
   useEffect(() => { window.scrollTo(0, 0) }, [pathname])
@@ -33,6 +33,7 @@ function App() {
   path="/verify-certificate"
   element={<CertificateVerification />}
 /><Route path="/contact" element={<Contact />} /><Route path="*" element={<NotFound />} /></Routes></main>
+<Chatbot />
       <Footer />
       <ScrollToTop />
     </BrowserRouter>

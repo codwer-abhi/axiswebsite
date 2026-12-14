@@ -49,6 +49,9 @@ function Footer() {
                   {link.label}
                 </Link>
               ))}
+              <Link to="/verify-certificate">
+  Verify Certificate
+</Link>
             </div>
 
             <div>

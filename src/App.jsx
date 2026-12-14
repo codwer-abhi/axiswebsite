@@ -13,6 +13,7 @@ import Portfolio from './pages/Portfolio/Portfolio'
 import Contact from './pages/Contact/Contact'
 import Blog from './pages/Blog/Blog'
 import NotFound from './pages/NotFound/NotFound'
+import CertificateVerification from './components/CertificateVerification/CertificateVerification'
 import './App.css'
 
 function RouteReset() {
@@ -28,7 +29,10 @@ function App() {
       <ScrollEffects />
       <CursorEffects />
       <Navbar />
-      <main><Routes><Route path="/" element={<Home />} /><Route path="/about" element={<About />} /><Route path="/services" element={<Services />} /><Route path="/products" element={<Products />} /><Route path="/portfolio" element={<Portfolio />} /><Route path="/blog" element={<Blog />} /><Route path="/contact" element={<Contact />} /><Route path="*" element={<NotFound />} /></Routes></main>
+      <main><Routes><Route path="/" element={<Home />} /><Route path="/about" element={<About />} /><Route path="/services" element={<Services />} /><Route path="/products" element={<Products />} /><Route path="/portfolio" element={<Portfolio />} /><Route path="/blog" element={<Blog />} /><Route
+  path="/verify-certificate"
+  element={<CertificateVerification />}
+/><Route path="/contact" element={<Contact />} /><Route path="*" element={<NotFound />} /></Routes></main>
       <Footer />
       <ScrollToTop />
     </BrowserRouter>

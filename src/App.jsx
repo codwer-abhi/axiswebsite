@@ -13,6 +13,7 @@ import Portfolio from './pages/Portfolio/Portfolio'
 import Contact from './pages/Contact/Contact'
 import Blog from './pages/Blog/Blog'
 import NotFound from './pages/NotFound/NotFound'
+import PDFQRCode from './components/PDFQRCode/PDFQRCode'
 import CertificateVerification from './components/CertificateVerification/CertificateVerification'
 import './App.css'
 import Chatbot from "./components/Chatbot/Chatbot";
@@ -29,10 +30,11 @@ function App() {
       <ScrollEffects />
       <CursorEffects />
       <Navbar />
-      <main><Routes><Route path="/" element={<Home />} /><Route path="/about" element={<About />} /><Route path="/services" element={<Services />} /><Route path="/products" element={<Products />} /><Route path="/portfolio" element={<Portfolio />} /><Route path="/blog" element={<Blog />} /><Route
+      <main><Routes><Route path="/" element={<Home />} /><Route path="/documents" element={<PDFQRCode />} /><Route path="/about" element={<About />} /><Route path="/services" element={<Services />} /><Route path="/products" element={<Products />} /><Route path="/portfolio" element={<Portfolio />} /><Route path="/blog" element={<Blog />} /><Route
   path="/verify-certificate"
   element={<CertificateVerification />}
 /><Route path="/contact" element={<Contact />} /><Route path="*" element={<NotFound />} /></Routes></main>
+
 <Chatbot />
       <Footer />
       <ScrollToTop />

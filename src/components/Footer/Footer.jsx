@@ -52,6 +52,7 @@ function Footer() {
               <Link to="/verify-certificate">
   Verify Certificate
 </Link>
+<Link to="/documents">pdf</Link>
             </div>
 
             <div>
